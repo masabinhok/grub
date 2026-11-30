@@ -1,8 +1,8 @@
 {
   "lastCommitDate": "2026-11-26T00:00:00.000Z",
-  "lastCheckedDate": "2026-11-28T23:37:56.544Z",
-  "hunger": 40,
-  "mood": "hungry",
+  "lastCheckedDate": "2026-11-30T00:05:11.477Z",
+  "hunger": 60,
+  "mood": "feral",
   "alive": true,
   "diedOn": null,
   "resurrections": 0,
@@ -34,10 +34,8 @@
     "streak": {
       "current": 0,
       "longest": 100,
-      "activeDays": 212,
+      "activeDays": 210,
       "spark": [
-        0,
-        10,
         0,
         2,
         1,
@@ -65,9 +63,11 @@
         0,
         1,
         0,
+        0,
+        0,
         0
       ],
-      "totalContributions": 2664
+      "totalContributions": 2642
     },
     "profile": {
       "name": "Sabin Shrestha",
@@ -250,7 +250,8 @@
         "2026-11-24": 0,
         "2026-11-25": 0,
         "2026-11-26": 0,
-        "2026-11-27": 0
+        "2026-11-27": 0,
+        "2026-11-28": 0
       },
       "views": {
         "2026-07-16": 0,
@@ -387,7 +388,8 @@
         "2026-11-24": 0,
         "2026-11-25": 0,
         "2026-11-26": 0,
-        "2026-11-27": 0
+        "2026-11-27": 0,
+        "2026-11-28": 0
       }
     }
   }
