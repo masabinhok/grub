@@ -1,8 +1,8 @@
 {
-  "lastCommitDate": "2026-11-26T00:00:00.000Z",
-  "lastCheckedDate": "2026-11-30T00:05:11.477Z",
-  "hunger": 60,
-  "mood": "feral",
+  "lastCommitDate": "2026-11-30T08:00:00Z",
+  "lastCheckedDate": "2026-12-01T08:29:44.309Z",
+  "hunger": 0,
+  "mood": "thriving",
   "alive": true,
   "diedOn": null,
   "resurrections": 0,
@@ -32,11 +32,10 @@
   },
   "cache": {
     "streak": {
-      "current": 0,
+      "current": 1,
       "longest": 100,
       "activeDays": 210,
       "spark": [
-        0,
         2,
         1,
         0,
@@ -65,9 +64,10 @@
         0,
         0,
         0,
+        4,
         0
       ],
-      "totalContributions": 2642
+      "totalContributions": 2644
     },
     "profile": {
       "name": "Sabin Shrestha",
@@ -75,9 +75,9 @@
       "bio": null,
       "company": "IOE, Pulchowk Campus",
       "location": "Kathmandu, Nepal",
-      "blog": "https://sabinshrestha3.com.np",
+      "blog": "www.sabinshrestha3.com.np",
       "followers": 16,
-      "publicRepos": 34,
+      "publicRepos": 35,
       "stars": 24,
       "languages": [
         [
@@ -89,11 +89,11 @@
           8
         ],
         [
-          "Python",
-          2
+          "Kotlin",
+          3
         ],
         [
-          "Kotlin",
+          "Python",
           2
         ],
         [
@@ -251,7 +251,9 @@
         "2026-11-25": 0,
         "2026-11-26": 0,
         "2026-11-27": 0,
-        "2026-11-28": 0
+        "2026-11-28": 0,
+        "2026-11-29": 0,
+        "2026-11-30": 0
       },
       "views": {
         "2026-07-16": 0,
@@ -389,7 +391,9 @@
         "2026-11-25": 0,
         "2026-11-26": 0,
         "2026-11-27": 0,
-        "2026-11-28": 0
+        "2026-11-28": 0,
+        "2026-11-29": 0,
+        "2026-11-30": 0
       }
     }
   }
