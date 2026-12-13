@@ -1,6 +1,6 @@
 {
-  "lastCommitDate": "2026-12-12T08:00:00Z",
-  "lastCheckedDate": "2026-12-12T09:27:53.794Z",
+  "lastCommitDate": "2026-12-12T09:10:39Z",
+  "lastCheckedDate": "2026-12-13T07:30:42.793Z",
   "hunger": 0,
   "mood": "thriving",
   "alive": true,
@@ -34,9 +34,8 @@
     "streak": {
       "current": 2,
       "longest": 100,
-      "activeDays": 208,
+      "activeDays": 206,
       "spark": [
-        66,
         12,
         1,
         145,
@@ -65,9 +64,10 @@
         24,
         0,
         88,
-        53
+        53,
+        0
       ],
-      "totalContributions": 2800
+      "totalContributions": 2793
     },
     "profile": {
       "name": "Sabin Shrestha",
