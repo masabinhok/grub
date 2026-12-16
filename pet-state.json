@@ -1,8 +1,8 @@
 {
   "lastCommitDate": "2026-12-15T08:00:00Z",
-  "lastCheckedDate": "2026-12-16T08:29:11.973Z",
-  "hunger": 0,
-  "mood": "thriving",
+  "lastCheckedDate": "2026-12-16T23:58:52.834Z",
+  "hunger": 20,
+  "mood": "hungry",
   "alive": true,
   "diedOn": null,
   "resurrections": 0,
